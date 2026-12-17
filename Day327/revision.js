@@ -1,4 +1,4 @@
-// # 1021. Remove Outermost Parentheses
+// #1021. Remove Outermost Parentheses
 
     let level = 0;
     let result = "";
