@@ -15,4 +15,4 @@ var removeDuplicates = function(nums) {
     }
     console.log(nums);
     return (tracker+1);
-};
+}
